@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f2e95608e3cda746b13c5d4683db74e, type: 3}
+  m_Name: Review2Settings
+  m_EditorClassIdentifier: Assembly-CSharp::Review2.Review2Settings
+  bandCount: 6
+  edgeThreshold: 0.08
+  normalWeight: 0.65
+  distanceAttenuation: 0.85
+  nearDepth: 0.05
+  farDepth: 0.9
+  fovOffset: 0
+  lensWarp: 0.08
+  speedRemapAlpha: 0.35
+  bankingLambda: 3
+  targetWidth: 1280
+  targetHeight: 720
+  targetFps: 30
+  farDepthReference: 100

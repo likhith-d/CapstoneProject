@@ -1,0 +1,32 @@
+# Oversized / unused scene file (breaks GitHub 100 MB limit)
+projects/GaussianExample-URP/Assets/GaussianData/garden.ply
+projects/GaussianExample-URP/Assets/GaussianData/garden.ply.meta
+
+# Duplicate auto-recovery scene copies
+projects/GaussianExample-URP/Assets/_Recovery/
+projects/GaussianExample-URP/Assets/_Recovery.meta
+
+# Unity generated folders
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+.vs/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+.DS_Store
+Thumbs.db
+# Oversized / unused scene file (breaks GitHub 100 MB limit)
+projects/GuassianExample-URP/Assets/GaussianData/garden.ply
+projects/GuassianExample-URP/Assets/GaussianData/garden.ply.meta
+
+# Duplicate auto-recovery scene copies
+projects/GuassianExample-URP/Assets/_Recovery/
+projects/GuassianExample-URP/Assets/_Recovery.meta
